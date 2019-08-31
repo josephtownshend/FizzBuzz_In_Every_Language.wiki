@@ -4,3 +4,6 @@ follow installation instructions on Rust homepage
 $ ./main - this command runs the file
 
 `Hello, world!`
+
+to run tests use 
+`$ cargo test`
