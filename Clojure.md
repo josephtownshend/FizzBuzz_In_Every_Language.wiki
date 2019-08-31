@@ -4,4 +4,8 @@ https://howistart.org/posts/clojure/1/
 
 `$ cd` into project
 
-you now have a skeleton directory with a broken test, can you fix it?
+You now have a skeleton directory.
+
+But, you have a broken test, can you fix it?
+
+`$ lein test` 
